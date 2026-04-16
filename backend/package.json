@@ -1,0 +1,16 @@
+{
+  "name": "fleet-radar-backend",
+  "version": "1.0.0",
+  "description": "Fleet Radar backend - event-driven vehicle state",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "socket.io": "^4.7.5"
+  }
+}
